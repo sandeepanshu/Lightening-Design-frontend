@@ -73,12 +73,12 @@ const ContentSection = () => {
           Welcome to SLDS 2
         </h2>
         <div className="w-full aspect-video bg-navy rounded-lg flex items-center justify-center mb-4">
-          <div className="text-center text-primary-foreground/60">
+          {/* <div className="text-center text-primary-foreground/60">
             <div className="w-16 h-16 rounded-full border-2 border-primary-foreground/40 flex items-center justify-center mx-auto mb-2">
               <div className="w-0 h-0 border-l-[12px] border-l-primary-foreground/60 border-y-[8px] border-y-transparent ml-1" />
             </div>
             <p className="text-sm">0:00 / 1:33</p>
-          </div>
+          </div> */}
         </div>
       </section>
 
