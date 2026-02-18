@@ -17,13 +17,15 @@ const Sidebar = () => {
   const [searchQuery, setSearchQuery] = useState("");
 
   return (
-    <aside className="w-60 border-r border-border bg-background flex-shrink-0 flex flex-col h-full overflow-y-auto">
+    <aside className="hidden md:flex w-60 border-r border-border bg-background flex-shrink-0 flex flex-col h-full overflow-y-auto">
       {/* Logo */}
       <div className="px-4 pt-6 pb-4">
         <div className="flex items-center gap-2">
           <Cloud className="w-6 h-6 text-primary" />
           <div>
-            <span className="text-sm font-bold text-navy">Lightning Design System</span>
+            <span className="text-sm font-bold text-navy">
+              Lightning Design System
+            </span>
           </div>
         </div>
       </div>
@@ -51,9 +53,13 @@ const Sidebar = () => {
           >
             <span className="flex items-center gap-1">
               {item.label}
-              {item.external && <ExternalLink className="w-3 h-3 text-muted-foreground" />}
+              {item.external && (
+                <ExternalLink className="w-3 h-3 text-muted-foreground" />
+              )}
             </span>
-            {item.hasChildren && <ChevronRight className="w-4 h-4 text-muted-foreground" />}
+            {item.hasChildren && (
+              <ChevronRight className="w-4 h-4 text-muted-foreground" />
+            )}
           </button>
         ))}
       </nav>

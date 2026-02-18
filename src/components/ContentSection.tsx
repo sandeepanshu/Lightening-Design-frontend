@@ -59,7 +59,7 @@ const ConnectCard = ({ icon, title }: ConnectCardProps) => (
 
 const ContentSection = () => {
   return (
-    <div className="max-w-3xl mx-auto px-8 py-12">
+    <div className="max-w-4xl mx-auto px-4 md:px-8 py-8 md:py-12">
       {/* Table of contents icon */}
       <div className="flex justify-end mb-6">
         {/* <button className="p-2 border border-border rounded-lg hover:bg-secondary transition-colors">
@@ -94,7 +94,7 @@ const ContentSection = () => {
           support the dynamic UI needs of generative-AI experiences.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6">
           <FeatureCard
             image={cardDiscover}
             title="Discover what's new with SLDS 2"
@@ -120,7 +120,7 @@ const ContentSection = () => {
           capabilities.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
           <FeatureCard
             image={cardAdmins}
             title="Admins"
@@ -151,7 +151,7 @@ const ContentSection = () => {
           consistent, and accessible.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6">
           <FeatureCard
             image={cardAiSlds}
             title="AI and SLDS 2"
@@ -170,7 +170,7 @@ const ContentSection = () => {
         <h2 className="text-3xl font-bold text-foreground mb-8">
           Let's connect
         </h2>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
           <ConnectCard
             icon={<span className="text-2xl font-bold">in</span>}
             title="Salesforce Designers"
